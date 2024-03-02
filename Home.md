@@ -1,1 +1,0 @@
-Welcome to the CC7532-ENGENHARIA-DE-SOFTWARE wiki!
