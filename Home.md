@@ -1,5 +1,5 @@
 <p align="center"> 
-  <img src="https://github.com/Gaba0022/CC7532-ENGENHARIA-DE-SOFTWARE/blob/main/repository-imgs/Logo.png" alt="Logo iPorco" width="25%">
+  <img src="https://github.com/Gaba0022/CC7532-ENGENHARIA-DE-SOFTWARE/blob/main/repository-assets/Logo.png" alt="Logo iPorco" width="25%">
 </p>
 
 # Aplicativo Du Porco
